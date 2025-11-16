@@ -1,0 +1,9 @@
+2025-11-14 10:12:45 INFO  UserService - User logged in successfully
+2025-11-14 10:13:12 ERROR PaymentService - Payment failed due to insufficient balance
+2025-11-14 10:13:12 ERROR PaymentService - Payment failed due to insufficient balance
+2025-11-14 10:13:12 ERROR PaymentService - Payment failed due to insufficient balance
+2025-11-14 10:13:12 ERROR PaymentService - Payment failed due to insufficient balance
+2025-11-14 10:15:01 DEBUG AuthService - Token refreshed successfully
+
+2025-11-14 12:13:12 ERROR PaymentService - Payment failed due to insufficient balance
+2025-11-14 12:15:01 DEBUG AuthService - Token refreshed successfully

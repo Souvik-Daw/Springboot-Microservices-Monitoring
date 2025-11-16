@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Zipkin
+    
+management:
+  tracing:
+    sampling:
+      probability: 1.0
